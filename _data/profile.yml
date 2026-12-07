@@ -120,7 +120,7 @@ projects:
     preview:
       image: /assets/images/projects/nature-conference-2026/preview.gif
       poster: /assets/images/projects/nature-conference-2026/shell-game.webp
-      alt: A robot lifting a cup during a shell-game demonstration
+      alt: Cups being shuffled before a robot lifts a cup during a shell-game demonstration
       width: 400
       height: 225
     videos:

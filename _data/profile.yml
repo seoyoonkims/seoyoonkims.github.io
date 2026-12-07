@@ -117,6 +117,9 @@ projects:
     title: "2026 Nature Conference: Autonomous Robotics"
     url: /projects/nature-conference-2026/
     description: A robot that successfully plays the shell game regardless of tricks, shuffle speed, or shuffle length, showcased in a live demo at the 2026 Nature Conference.
+    conference:
+      name: 2026 Nature Conference
+      url: https://www.nature.com/naturecareers/event/12858573/autonomous-robotics/
     preview:
       image: /assets/images/projects/nature-conference-2026/preview.gif
       poster: /assets/images/projects/nature-conference-2026/shell-game.webp
@@ -140,20 +143,21 @@ projects:
         poster: /assets/images/projects/nature-conference-2026/robot-view.webp
         width: 2520
         height: 1080
+    youtube:
+      url: https://www.youtube.com/watch?v=UrpXpgSSxsY
+      embed_url: https://www.youtube-nocookie.com/embed/UrpXpgSSxsY
+      title: ‘손목 카메라’ 뜬 휴머노이드, 전세계 로봇 전문가 집중 — 산업방송 채널i
     photos:
       - src: /assets/images/projects/nature-conference-2026/conference-venue.webp
         alt: Exhibition hall under the Nature Conferences Autonomous Robotics banner, with booths and attendees
-        caption: Nature Conferences — Autonomous Robotics · 13–15 October 2026
         width: 1600
         height: 1067
       - src: /assets/images/projects/nature-conference-2026/irsl-booth.webp
         alt: A dual-arm robot behind three metal cups on a green table, with a sign reading “Can you fool the robot?”
-        caption: Live shell-game demo at the Intelligent Robotic Systems Lab (IRSL) booth
         width: 1600
         height: 1200
       - src: /assets/images/projects/nature-conference-2026/demo-audience.webp
         alt: Conference attendees crowding around the dual-arm robot and the three cups on the green table
-        caption: Attendees watching the robot play the shell game
         width: 1600
         height: 1200
 

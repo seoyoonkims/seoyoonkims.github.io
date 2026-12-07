@@ -8,7 +8,8 @@ project_id: nature-conference-2026
 ---
 
 {% assign project = site.data.profile.projects | where: 'id', page.project_id | first %}
-<p>{{ project.description | escape }}</p>
+{% capture conference_link %}<a href="{{ project.conference.url | escape }}">{{ project.conference.name | escape }}</a>{% endcapture %}
+<p>{{ project.description | escape | replace: project.conference.name, conference_link }}</p>
 
 {% for video in project.videos %}
 <section aria-labelledby="{{ video.id }}">
@@ -23,15 +24,26 @@ project_id: nature-conference-2026
 </section>
 {% endfor %}
 
+{% if project.youtube %}
+<section aria-labelledby="media-coverage">
+  <h2 id="media-coverage">Media coverage</h2>
+  <div class="project-video">
+    <iframe src="{{ project.youtube.embed_url | escape }}" title="{{ project.youtube.title | escape }}" width="560" height="315" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <p class="project-video-link"><a href="{{ project.youtube.url | escape }}">Watch on YouTube</a></p>
+</section>
+{% endif %}
+
 {% if project.photos %}
 <section aria-labelledby="photos">
   <h2 id="photos">Photos</h2>
-  {% for photo in project.photos %}
-  <figure class="project-photo">
-    <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
-    <figcaption>{{ photo.caption | escape }}</figcaption>
-  </figure>
-  {% endfor %}
+  <div class="project-gallery">
+    {% for photo in project.photos %}
+    <a class="project-photo" href="{{ photo.src | relative_url }}">
+      <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
+    </a>
+    {% endfor %}
+  </div>
 </section>
 {% endif %}
 

@@ -164,7 +164,7 @@ skills:
   - category: Programming & hardware
     items: [Python, C/C++, MATLAB, SystemVerilog]
   - category: Robotics & machine learning
-    items: [PyTorch, ROS, Isaac Lab, CUDA]
+    items: [PyTorch, ROS, CUDA]
 
 navigation:
   - title: Post

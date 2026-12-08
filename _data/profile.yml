@@ -113,7 +113,7 @@ experience:
 
 projects:
   - id: nature-conference-2026
-    title: "2026 Nature Conference: Autonomous Robotics"
+    title: "Shell Game at the 2026 Nature Conference: Autonomous Robotics"
     url: /projects/nature-conference-2026/
     description: A robot that successfully plays the shell game regardless of tricks, shuffle speed, or shuffle length, showcased in a live demo at the 2026 Nature Conference.
     conference:
